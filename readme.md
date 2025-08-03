@@ -13,7 +13,8 @@ The NPC is visible, stationary, and uses ox_target for interaction zones. User i
 ## Installation
 
 1. Add the `f-npchospital` files to your resource folder.
-2. Start the resource by adding Start `f-npchospital` to your `server.cfg`
+2. Start the resource by adding Start `esx-f-npc-hospital` to your `server.cfg`
 
 
 Have fun 😀
+
